@@ -1,0 +1,67 @@
+/* --- UploadModule Component Styles --- */
+
+.upload-module {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.upload-zone__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  pointer-events: none;
+}
+
+.upload-zone__icon {
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+.upload-zone__text {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--color-secondary);
+}
+
+.upload-zone__hint {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.upload-zone__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Drag-over state */
+.upload-zone--drag-over {
+  background-color: rgba(37, 99, 235, 0.08);
+  border-color: var(--color-accent);
+  animation: none;
+}
+
+/* Preview */
+.upload-preview {
+  margin-top: var(--spacing-md);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+
+.upload-preview__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
+  background-color: #f8fafc;
+}

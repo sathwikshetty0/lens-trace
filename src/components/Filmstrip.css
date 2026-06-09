@@ -1,0 +1,51 @@
+/* =============================================================
+   Filmstrip Component Styles
+   ============================================================= */
+
+.filmstrip {
+  display: flex;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  overflow-x: auto;
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--card-radius);
+}
+
+.filmstrip__item {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-xs);
+  border: 2px solid transparent;
+  border-radius: var(--card-radius);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  background: none;
+  font-family: var(--font-ui);
+}
+
+.filmstrip__item:hover {
+  border-color: var(--color-border);
+}
+
+.filmstrip__item--selected {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 1px var(--color-accent);
+}
+
+.filmstrip__thumbnail {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: calc(var(--card-radius) - 2px);
+  display: block;
+}
+
+.filmstrip__frame-number {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-family: var(--font-data);
+}

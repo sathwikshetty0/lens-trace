@@ -1,0 +1,43 @@
+/* =============================================================
+   FrameResultsTable Component Styles
+   ============================================================= */
+
+.frame-results-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+}
+
+.frame-results-table thead {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+}
+
+.frame-results-table th {
+  padding: var(--spacing-sm) var(--spacing-md);
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.frame-results-table td {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.frame-results-table tbody tr {
+  transition: background-color var(--transition-fast);
+}
+
+.frame-results-table tbody tr:hover {
+  background-color: rgba(37, 99, 235, 0.04);
+}
+
+.frame-results-table__best-frame {
+  background-color: rgba(37, 99, 235, 0.1);
+}
+
+.frame-results-table__best-frame:hover {
+  background-color: rgba(37, 99, 235, 0.15);
+}

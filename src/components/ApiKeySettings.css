@@ -1,0 +1,81 @@
+.api-settings {
+  padding: var(--spacing-lg);
+}
+
+.api-settings__header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.api-settings__header h3 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.api-settings__icon {
+  font-size: 1.25rem;
+}
+
+.api-settings__badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: rgba(22, 163, 74, 0.1);
+  color: var(--color-success);
+  padding: 2px 8px;
+  border-radius: 10px;
+  letter-spacing: 0.5px;
+}
+
+.api-settings__desc {
+  font-size: 0.825rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.5;
+}
+
+.api-settings__input-row {
+  display: flex;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-sm);
+}
+
+.api-settings__input {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--card-radius);
+  font-family: var(--font-data);
+  font-size: 0.85rem;
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.api-settings__input:focus {
+  border-color: var(--color-accent);
+}
+
+.api-settings__toggle-btn {
+  padding: var(--spacing-sm);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  font-size: 1rem;
+}
+
+.api-settings__actions {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.api-settings__clear-btn {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.api-settings__clear-btn:hover {
+  border-color: var(--color-error);
+  color: var(--color-error);
+}

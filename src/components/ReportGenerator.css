@@ -1,0 +1,104 @@
+/* =============================================================
+   ReportGenerator — Component Styles
+   ============================================================= */
+
+.report-generator {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* --- Vehicle Type Section --- */
+.report-generator__vehicle-type {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: 1.25rem;
+}
+
+.report-generator__vehicle-icon {
+  font-size: 1.75rem;
+}
+
+.report-generator__vehicle-label {
+  font-weight: 600;
+  text-transform: capitalize;
+  color: var(--color-secondary);
+}
+
+/* --- Plate Section --- */
+.report-generator__plate-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.report-generator__plate-label {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+/* --- Confidence Section --- */
+.report-generator__confidence {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-sm);
+}
+
+.report-generator__confidence-label {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.report-generator__confidence-value {
+  font-size: 1.25rem;
+  color: var(--color-secondary);
+}
+
+/* --- Image Comparison Section --- */
+.report-generator__images {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.report-generator__images-label {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.report-generator__image-comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-md);
+}
+
+.report-generator__image-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.report-generator__image-panel img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--spacing-xs);
+}
+
+.report-generator__image-caption {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+/* --- Actions Section --- */
+.report-generator__actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
